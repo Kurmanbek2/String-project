@@ -53,6 +53,7 @@ The application is structured into **12 modular functions** inside `TextCompress
 
 ## Screenshots
 * **Compression Mode & Report:**
+* 
   <img width="361" height="167" alt="image" src="https://github.com/user-attachments/assets/01ac1c58-a91d-4ff5-aece-d2f1c5f2d9dd" />
 
 * **Decompression & Error Handling:**
