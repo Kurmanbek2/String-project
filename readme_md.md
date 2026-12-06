@@ -3,11 +3,15 @@
 A modular Java command-line tool that compresses raw text files using Run-Length Encoding (RLE) with digit/backslash escaping and decompresses them back to the exact original text with zero data loss.
 
 ## Project Links
-* **Presentation Slides:** [Insert Link to Presentation Here]
 * **Video Walkthrough (Demo):** [Insert Link to Video Recording Here]
 
 ---
-
+### 📂 How to View the Presentation
+Since presentation files (.pptx or .pdf) on GitHub may not display correctly with a direct click, please follow these steps to view them properly:
+1. Navigate to the presentation file in the repository.
+2. Click on the file name to open its preview page.
+3. In the upper right corner above the file view, click the **«Download»** button (or **«View raw»** if the file opens as text).
+4. Open the downloaded file locally on your computer (using Microsoft PowerPoint, Google Slides, or any compatible viewer).
 ## Overview
 
 ### Design
