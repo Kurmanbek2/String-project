@@ -53,6 +53,8 @@ The application is structured into **12 modular functions** inside `TextCompress
 
 ## Screenshots
 * **Compression Mode & Report:**
-  `[Insert Screenshot of Compression Console Output & stats_output.txt]`
+  <img width="361" height="167" alt="image" src="https://github.com/user-attachments/assets/01ac1c58-a91d-4ff5-aece-d2f1c5f2d9dd" />
+
 * **Decompression & Error Handling:**
-  `[Insert Screenshot of Decompression & Corrupted File Error]`
+<img width="464" height="113" alt="image" src="https://github.com/user-attachments/assets/1e5cdc96-5f59-4d94-84b4-db12c77e6fc9" />
+
