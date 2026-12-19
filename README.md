@@ -5,7 +5,7 @@ A modular Java command-line tool that compresses raw text files using Run-Length
 ## Project videos
 [part1](https://youtu.be/FA1khEmm7Ew)
 [part2](https://youtu.be/AX7ohm-Uci4)
-[part3](https://youtu.be/TtQQqU0M7gU)
+[part3](https://youtu.be/dNPKY9LH6f0)
 [part4](https://youtu.be/TtQQqU0M7gU)
 
 ---
